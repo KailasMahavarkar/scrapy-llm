@@ -1,0 +1,42 @@
+# Scraper Service Dependencies
+# Standalone web scraping service
+
+# FastAPI and server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.5
+pydantic-settings==2.7.1
+
+# Web scraping libraries
+requests==2.32.3
+beautifulsoup4==4.12.3
+lxml==5.3.0
+html2text==2024.2.26
+
+# Playwright
+playwright==1.51.0
+
+# Configuration
+python-dotenv==1.0.1
+
+# Logging
+structlog==24.4.0
+
+# User Agents
+user-agents==2.2.0
+
+# HTTP client for OpenRouter API
+httpx==0.27.2
+
+# LangChain for LLM integration (OpenRouter)
+langchain-openai>=0.1.0
+langchain-core>=0.1.0
+
+# Database (PostgreSQL)
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+
+# Celery for task queue
+celery==5.3.4
+redis==5.0.1
+
